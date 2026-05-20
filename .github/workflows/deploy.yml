@@ -8,3 +8,7 @@ jobs:
         steps:
             - name: print a message
               run: echo "Hello from my first job"
+            - name: print command
+              run: |
+                  pwd 
+                  ls
